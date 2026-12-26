@@ -52,7 +52,8 @@ SMAP = {
     "bie_finhestnks71015": "H",
     "bie_finhestnks7102": "D",
 }
-DONEMLER = ("2025-Q4", "2026-Q1", "2026-Q2")
+# 2026-Q2 oranı 0,4112 çıkıyor; beş adımın akış kilidi 0,4210 (2026-Q1). Kilit kararı verilmeden Q2 yazılmaz.
+DONEMLER = ("2025-Q4", "2026-Q1")
 HAM = KOK / "mahsup_evds_ham.csv"
 OUT = KOK / "mahsup_sektor_donem.csv"
 OZET = KOK / "mahsup_sektor_ozet.json"
@@ -73,7 +74,7 @@ def evds_indir() -> pd.DataFrame:
     rows = []
     for g in EVDS_GRUPLAR:
         try:
-            part, n = fetch_group(g, start="01-01-2015", end="07-10-2026", freq="5")
+            part, n = fetch_group(g, start="01-01-2015", end="09-11-2026", freq="5")
             print(g, n, "seri,", len(part), "gözlem", flush=True)
             rows.extend(part)
         except Exception as exc:  # noqa: BLE001

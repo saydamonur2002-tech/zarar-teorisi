@@ -10,7 +10,7 @@
 2026-Q1,,1.0,yurtici_yp_tl_karsilik,10026.3,10026.3,0.0,milyar TL karsilik,olcum_cevrilemez,USD stok durur. TL karşılığı kur ile ölçeklenir.
 2026-Q1,,1.0,gercek_kisi_yp,6639.4,6639.4,0.0,milyar TL karsilik,olcum_cevrilemez,Adım 4 adresidir. Fiat TL stokuna girmez.
 2026-Q1,,1.0,tuzel_yp,3386.9,3386.9,0.0,milyar TL karsilik,olcum_cevrilemez,USD stok durur.
-2030-Q4,1,1.0,kagit_stok_theta_025,4840.5,4840.5,0.0,milyar TL,band_varsayim,"Ayrı kat. Para toplamına eklenmez. θ=0,25, χ=0."
+2030-Q4,1,1.0,kagit_stok_theta_025,5066.5,5066.5,0.0,milyar TL,band_varsayim,"Ayrı kat. Para toplamına eklenmez. θ=0,25, χ=0."
 2030-Q1,0.25,1.0,tl_para_toplam,16472.8,16472.8,0.0,milyar TL,senaryo_takvimi,"Stok 2026-Q1 ölçümüdür, 2030'a taşınmaz."
 2030-Q1,0.25,1.0,kur_carpan,1.0,1.0,0.0,carpan,kimlik,kur_yeni = λ · kur_eski. Düzey tahmini bu dosyada yok.
 2030-Q1,0.25,1.0,usd_stok_carpan,1.0,1.0,0.0,carpan,kimlik,USD stok durur.

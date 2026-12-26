@@ -10,7 +10,7 @@ Her adım kendi dosyasını yazar; sonraki, öncekinin etiketini okur; `ihlal` i
 | --- | --- | --- | --- | --- |
 | 1 stok | `adim1_stok.csv` | H-S1 temiz, H-S2 temiz | `temiz` | eski_tavan 0.0728; yeni_tavan 0.2582; silinen boş |
 | 2 | `adim2.csv` | H-A2 temiz | `temiz` | temerrüt 0, `modellendi`; holding_odeme_orani 0.5; ucret_gecis_beta 0.3 parametre |
-| 3 | `adim3.csv` | H-A3 temiz | `temiz` | kredi ihtiyacı 0.0 `modellendi`; F F.4 25,339.8 `olculdu` (stok) |
+| 3 | `adim3.csv` | H-A3 temiz | `temiz` | kredi ihtiyacı 0.0 `modellendi`; F F.4 27,441.9 `olculdu` (stok) |
 | 4 | `adim4.csv` | H-A4 temiz | `temiz` | üç adres adayı `olculdu`; senet `modellenmedi`, ihraç/prim/çıkış boş |
 | 5 | `adim5.csv` | H-A5 temiz | `temiz` | kira `olculmedi`; HEKİS havuz kirası 20,000 TL/ay `modellendi` |
 
@@ -40,8 +40,8 @@ Adım dosyalarına ve kapılara yazılmaz; etiketiyle okunur. Harita: `GIRDI_HAR
 | 1 | `adim1_nace_sonuc.json` | `adim1_nace.py` | F içi silinen_max oranı: 0.9139 | `ust_sinir_nace` |
 | 2 | `adim2_nace_ag_sonuc.json` | `adim2_nace_ag.py` | λ* (G1 çapası): 0.8931 | `kalibrasyon_varsayim` |
 | 3 | `adim3_faiz_durma_sonuc.json` | `adim3_faiz_durma.py` | ψ etkin faiz payı: 0.3584 | `olcum_turevi` |
-| 4 | `adim4_adres_yonlendirme_sonuc.json` | `adim4_adres_yonlendirme.py` | adres toplamı milyar: 19361.9 | `olcum` |
-| kapı | `gecis_payi_band_sonuc.json` | `gecis_payi_band.py` | geçiş payı nokta tahmini: 0.9389 | `tahmin_ols` |
+| 4 | `adim4_adres_yonlendirme_sonuc.json` | `adim4_adres_yonlendirme.py` | adres toplamı milyar: 20266.1 | `olcum` |
+| kapı | `gecis_payi_band_sonuc.json` | `gecis_payi_band.py` | geçiş payı nokta tahmini: 0.9388 | `tahmin_ols` |
 | 5 | `adim5_kira_sonuc.json` | `adim5_kira.py` | birim kira TL/m²/ay: 275.37 | `olcum` |
 
 ## Maliyet ve yürütme maliyeti

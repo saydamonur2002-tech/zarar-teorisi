@@ -31,6 +31,9 @@ BK_DUZELTME = _os.environ.get("ZT_BK_DUZELTME", "alt")
 LM_SECIM = _os.environ.get("ZT_LM", "orantili")
 NAKIT_SECIM = _os.environ.get("ZT_NAKIT", "S1")
 _SON_DONEM = [None]
+# Değerleme = S_t - S_{t-1} - işlem. TCMB 2026-Q1'i revize etti, depoda Q1 eski çekimdir; revize Q1 çekilmeden
+# 2026-Q2 değerlemesi yazılmaz. Q1 yeniden çekilince bu sınır ilerletilir.
+DEGERLEME_SON = "2026-Q1"
 _AKIM_IDS = set()  # akım tablolarının kimliği: B' düzeltmesi akımda ΔX olarak girer
 
 
@@ -212,7 +215,8 @@ def simulate(L, G, nfp, x, lam=0.5, kappa=0.1, hops=80):
 def main():
     stab, ftab, tcs, tcf = load()
     periods = sorted({k[1] for k in stab})
-    q = [p for p in periods if p >= "2015-Q1"]
+    q_tum = [p for p in periods if p >= "2015-Q1"]
+    q = [p for p in q_tum if p <= DEGERLEME_SON]  # panel ve değerleme testleri
     out = {}
 
     # A1: D çevirme doğrulaması (akımda ayrı)
@@ -257,7 +261,7 @@ def main():
 
     # SFC işlem-akış matrisi (satır enstrüman, sütun hazne): net edinim = varlık işlemi - yükümlülük işlemi
     sfc = []
-    for p in q:
+    for p in q_tum:
         Af, Yf = panel(ftab, tcf, p)
         net = Af - Yf
         for k, n in enumerate(names):
@@ -315,8 +319,21 @@ def main():
     pd.DataFrame(G, index=SEC, columns=SEC).round(4).to_csv(DIR / "G_v2_2026-Q1.csv", encoding="utf-8-sig")
     for n, M in Lm(As, Ys).items():
         pd.DataFrame(M, index=SEC, columns=SEC).round(4).to_csv(DIR / f"Lm_{n}_2026-Q1.csv", encoding="utf-8-sig")
+    # Son gözlem çeyreği 2026-Q1'den yeniyse matrisler ayrıca o dönem adıyla yazılır; 2026-Q1 dosyaları senaryoların tabanı olarak durur.
+    son = q_tum[-1]
+    if son > "2026-Q1":
+        As_s, Ys_s = panel(stab, tcs, son)
+        L_s, G_s = L_G(As_s, Ys_s)
+        for ad, M in {"L_v2": L_s, "G_v2": G_s, **{f"Lm_{n}": M for n, M in Lm(As_s, Ys_s).items()}}.items():
+            pd.DataFrame(M, index=SEC, columns=SEC).round(4).to_csv(DIR / f"{ad}_{son}.csv", encoding="utf-8-sig")
+        t = son.replace("-", "")
+        out[f"A1_stok_oran_{t}_D_cevrilmis"] = bal(stab, tcs, son, True).tolist()
+        out[f"A1_akim_oran_{t}_D_cevrilmis"] = bal(ftab, tcf, son, True).tolist()
+        nfp_s = np.array([stab.get(("H", son, 1), 0) + stab.get(("NPISH", son, 1), 0), stab[("F", son, 1)],
+                          stab[("B", son, 1)] - tcs[(son, 1)], stab[("K", son, 1)] + tcs[(son, 1)], stab[("D", son, 1)]])
+        out[f"nfp_{t}_trilyonTL"] = dict(zip(SEC, (nfp_s / 1e9).round(3).tolist()))
     ts = []
-    for p in q:
+    for p in q_tum:
         A_, Y_ = panel(stab, tcs, p)
         L_, G_ = L_G(A_, Y_)
         for j, s in enumerate(SEC):

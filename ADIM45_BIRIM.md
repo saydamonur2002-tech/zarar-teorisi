@@ -28,7 +28,7 @@ Banka kasasındaki para 356.3 bu nakit yükümlülüğünün içindedir. İkinci
 | Yurt içi YP | 10,026.3 | 10,026.3 | USD stok durur |
 | Gerçek kişi YP | 6,639.4 | 6,639.4 | fiat TL stokuna girmez |
 | Tüzel YP | 3,386.9 | 3,386.9 | USD stok durur |
-| Kâğıt stoku, θ=0,25, 2030-Q4 | 4,840.5 | 4,840.5 | ayrı kat, paraya eklenmez |
+| Kâğıt stoku, θ=0,25, 2030-Q4 | 5,066.5 | 5,066.5 | ayrı kat, paraya eklenmez |
 
 H VF.2 (15.356,8) toplama yazılmaz. YP'nin TL karşılığını da tutar. HPB yurt içi TL ile aynı çevre değildir.
 

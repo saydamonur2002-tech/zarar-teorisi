@@ -12,9 +12,9 @@ Yürütme maliyeti = tespit + tahsil + idari maliyet. Model (`yurutme_maliyet.py
 
 **Adım 2.** Akış, mahsupla silinen 14.602,3 milyar TL'dir (`adim2_nace_ag.csv`, silinen oranı %88,5). Ağ 17 NACE kısmı (Sektör Bilançoları 2024), 17 hane düğümü ve bir dış düğümden oluşur, 322 kenar vardır. Düğümler ölçümdür, kenar dağılımı çekim/RAS varsayımıdır ve tam grafta silinen oran üst sınırdır. Aynı nedenle yalnız %0,4 uygulanır: 58,4 milyar TL, tek seferlik üst sınır.
 
-**Adım 3.** Akış, duran faizdir (`adim3_faiz_durma.csv`): D = κ·u₂·S₀, I = ψ·(r/4)·D. S₀, EVDS'te firmaların kredi yükümlülüğüdür (F.4, 2026-Q1): 25.339,8 milyar TL, ölçüm. r, ticari kredi faizidir (TP.KTF17), son gözlem 2026-09'da %53,19 ve sonrası sabit tutulur (varsayım). ψ = 3.143,4 / (0,6038 × 14.527,5) = 0,3584, Sektör Bilançoları kapsamı ile EVDS arasındaki oran. κ (0,25; 0,5; 1,0) varsayımdır. 2029'da yıllık duran faiz 1.207,6 / 2.415,6 / 4.830,8 milyar TL olur ve yürütme maliyeti bunun ρ katıdır (ρ %9'da 108,7 / 217,4 / 434,8 milyar TL/yıl).
+**Adım 3.** Akış, duran faizdir (`adim3_faiz_durma.csv`): D = κ·u₂·S₀, I = ψ·(r/4)·D. S₀, EVDS'te firmaların kredi yükümlülüğüdür (F.4, 2026-Q2): 27.441,9 milyar TL, ölçüm. r, ticari kredi faizidir (TP.KTF17), son gözlem 2026-10'da %51,39 ve sonrası sabit tutulur (varsayım). ψ = 3.143,4 / (0,6038 × 14.527,5) = 0,3584, Sektör Bilançoları kapsamı ile EVDS arasındaki oran. κ (0,25; 0,5; 1,0) varsayımdır. 2029'da yıllık duran faiz 1.263,6 / 2.527,2 / 5.054,4 milyar TL olur ve yürütme maliyeti bunun ρ katıdır (ρ %9'da 113,7 / 227,4 / 454,9 milyar TL/yıl).
 
-**Adım 4.** İhraç, θ · 19.361,9 · Δu₃'tür; 19.361,9, üç ölçülmüş adres stokunun toplamıdır (hane vadeli mevduat 8.322,4 + firma vadeli mevduat 4.400,1 + gerçek kişi YP mevduat 6.639,4; 2026-Q1). θ ∈ {0,1; 0,25; 0,5}, yenileme χ ∈ {0; 0,5}, prim π ∈ {%2; %5} varsayımdır; ihraççı K′ de varsayımdır. 12 senaryoda 2029–2031 toplam prim 77,5 ile 1.058,9 milyar TL arasında, bankaların mevduat kaybından doğan yıllık kredi daralması (× 0,08) 154,9 ile 774,5 milyar TL arasındadır. Yürütme maliyeti prim toplamının ρ katıdır; ρ'nun bu adımdaki dayanağı en zayıftır, çünkü hedeflenmiş transfer idaresi için bildirilen aralık mevduat senedine taşınmıştır. Senedin endeks bacağı hesaplanmadığı için prim alt sınır olabilir.
+**Adım 4.** İhraç, θ · 20.266,1 · Δu₃'tür; 20.266,1, üç ölçülmüş adres stokunun toplamıdır (hane vadeli mevduat 9.082,9 + firma vadeli mevduat 4.753,1 + gerçek kişi YP mevduat 6.430,1; 2026-Q2). θ ∈ {0,1; 0,25; 0,5}, yenileme χ ∈ {0; 0,5}, prim π ∈ {%2; %5} varsayımdır; ihraççı K′ de varsayımdır. 12 senaryoda 2029–2031 toplam prim 80,9 ile 1.108,5 milyar TL arasında, bankaların mevduat kaybından doğan yıllık kredi daralması (× 0,08) 162,1 ile 810,6 milyar TL arasındadır. Yürütme maliyeti prim toplamının ρ katıdır; ρ'nun bu adımdaki dayanağı en zayıftır, çünkü hedeflenmiş transfer idaresi için bildirilen aralık mevduat senedine taşınmıştır. Senedin endeks bacağı hesaplanmadığı için prim alt sınır olabilir.
 
 **Adım 4.5.** Tanım repodadır (`ADIM45_BIRIM.md`): mevcut TL'den yeni fiat TL'ye geçiş, λ = 1 parite (varsayım), yeni lira altın ya da döviz üzerinde alacak değil, kur çapası 49,1274 TL/USD (`bes_yil_senaryo.csv` taban, tüm yıllarda sabit), pencere 2030-Q1..Q4. TL para stoku 16.472,8 milyar TL (2026-Q1). Plasebo kontrolü (`ADIM45_MALIYET.md`): TL bileşen payları λ'dan bağımsız aynı kalır; bu aritmetik gereğidir, para yanılsaması ve yuvarlama enflasyonu modelde yok. Fayda sıfır; tek gerçek terim yürütme maliyeti: A (banknot basımı ≈ 10 milyon $ × 49,1274 + kurum başı yazılım 20–100 bin $ × 100–1.000 kurum, varsayım) 0,59 – 5,40 milyar TL; B (tam yeni birim, GSYH 2025'in %0,3–1,0'ı, ikincil kaynak) 189,7 – 632,4 milyar TL üst referans.
 
@@ -33,27 +33,27 @@ Yürütme maliyeti = tespit + tahsil + idari maliyet. Model (`yurutme_maliyet.py
 ## Adım 3: faiz durma
 
 - **maliyet**: `yok`. Kredi ihtiyacı 0; faizin durması modellenmedi.
-- **yürütme ρ=0.4% (alt), κ=0.25: duran faiz 1,207.6 × ρ**: 4.8 – 4.8 milyar TL/yıl (2029) (`modellendi_band`). κ varsayım; r_t ileri sabit (Faz 3).
-- **yürütme ρ=9% (orta), κ=0.25: duran faiz 1,207.6 × ρ**: 108.7 – 108.7 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=25% (pilot payı), κ=0.25: duran faiz 1,207.6 × ρ**: 301.9 – 301.9 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=29% (üst), κ=0.25: duran faiz 1,207.6 × ρ**: 350.2 – 350.2 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=0.4% (alt), κ=0.5: duran faiz 2,415.6 × ρ**: 9.7 – 9.7 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=9% (orta), κ=0.5: duran faiz 2,415.6 × ρ**: 217.4 – 217.4 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=25% (pilot payı), κ=0.5: duran faiz 2,415.6 × ρ**: 603.9 – 603.9 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=29% (üst), κ=0.5: duran faiz 2,415.6 × ρ**: 700.5 – 700.5 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=0.4% (alt), κ=1.0: duran faiz 4,830.8 × ρ**: 19.3 – 19.3 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=9% (orta), κ=1.0: duran faiz 4,830.8 × ρ**: 434.8 – 434.8 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=25% (pilot payı), κ=1.0: duran faiz 4,830.8 × ρ**: 1207.7 – 1207.7 milyar TL/yıl (2029) (`modellendi_band`).
-- **yürütme ρ=29% (üst), κ=1.0: duran faiz 4,830.8 × ρ**: 1400.9 – 1400.9 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=0.4% (alt), κ=0.25: duran faiz 1,263.6 × ρ**: 5.1 – 5.1 milyar TL/yıl (2029) (`modellendi_band`). κ varsayım; r_t ileri sabit (Faz 3).
+- **yürütme ρ=9% (orta), κ=0.25: duran faiz 1,263.6 × ρ**: 113.7 – 113.7 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=25% (pilot payı), κ=0.25: duran faiz 1,263.6 × ρ**: 315.9 – 315.9 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=29% (üst), κ=0.25: duran faiz 1,263.6 × ρ**: 366.4 – 366.4 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=0.4% (alt), κ=0.5: duran faiz 2,527.2 × ρ**: 10.1 – 10.1 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=9% (orta), κ=0.5: duran faiz 2,527.2 × ρ**: 227.4 – 227.4 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=25% (pilot payı), κ=0.5: duran faiz 2,527.2 × ρ**: 631.8 – 631.8 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=29% (üst), κ=0.5: duran faiz 2,527.2 × ρ**: 732.9 – 732.9 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=0.4% (alt), κ=1.0: duran faiz 5,054.4 × ρ**: 20.2 – 20.2 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=9% (orta), κ=1.0: duran faiz 5,054.4 × ρ**: 454.9 – 454.9 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=25% (pilot payı), κ=1.0: duran faiz 5,054.4 × ρ**: 1263.6 – 1263.6 milyar TL/yıl (2029) (`modellendi_band`).
+- **yürütme ρ=29% (üst), κ=1.0: duran faiz 5,054.4 × ρ**: 1465.8 – 1465.8 milyar TL/yıl (2029) (`modellendi_band`).
 
 ## Adım 4: adres yönlendirme (senet)
 
-- **maliyet: prim toplamı 2029-2031**: 77.5 – 1058.9 milyar TL (`band_varsayim`). 12 senaryo; orta (θ 0,25 χ 0,5 π 0,05) 529.4. Endeks bacağı hesaplanmadı: alt sınır olabilir.
-- **maliyet: kredi daralması (tepe, yıllık)**: 154.9 – 774.5 milyar TL/yıl (`band_varsayim`). Orta 387.2. Banka mevduat kaybı × 0,08.
-- **yürütme ρ=0.4% (alt)**: 0.3 – 4.2 milyar TL (2029-31) (`modellendi_band`). Prim toplamı × ρ. ρ dayanağı zayıf: hedeflenmiş transfer idaresi aralığı senet ihracına taşındı.
-- **yürütme ρ=9% (orta)**: 7.0 – 95.3 milyar TL (2029-31) (`modellendi_band`). Orta senaryo prim 529.4 × ρ = 47.6.
-- **yürütme ρ=25% (pilot payı)**: 19.4 – 264.7 milyar TL (2029-31) (`modellendi_band`). hekis_model pilot SAFETY=1,25 (karar).
-- **yürütme ρ=29% (üst)**: 22.5 – 307.1 milyar TL (2029-31) (`modellendi_band`).
+- **maliyet: prim toplamı 2029-2031**: 80.9 – 1108.5 milyar TL (`band_varsayim`). 12 senaryo; orta (θ 0,25 χ 0,5 π 0,05) 554.0. Endeks bacağı hesaplanmadı: alt sınır olabilir.
+- **maliyet: kredi daralması (tepe, yıllık)**: 162.1 – 810.6 milyar TL/yıl (`band_varsayim`). Orta 405.3. Banka mevduat kaybı × 0,08.
+- **yürütme ρ=0.4% (alt)**: 0.3 – 4.4 milyar TL (2029-31) (`modellendi_band`). Prim toplamı × ρ. ρ dayanağı zayıf: hedeflenmiş transfer idaresi aralığı senet ihracına taşındı.
+- **yürütme ρ=9% (orta)**: 7.3 – 99.8 milyar TL (2029-31) (`modellendi_band`). Orta senaryo prim 554.0 × ρ = 49.9.
+- **yürütme ρ=25% (pilot payı)**: 20.2 – 277.1 milyar TL (2029-31) (`modellendi_band`). hekis_model pilot SAFETY=1,25 (karar).
+- **yürütme ρ=29% (üst)**: 23.5 – 321.5 milyar TL (2029-31) (`modellendi_band`).
 
 ## Adım 4.5: yeni para birimi (plasebo)
 
