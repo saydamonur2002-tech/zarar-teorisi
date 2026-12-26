@@ -63,7 +63,7 @@ def test_adim_dosyalari_kopruyu_okumaz():
         assert "enflasyon_etki" not in (KOK / ad).read_text(encoding="utf-8")
     a3 = (KOK / "adim3_faiz_durma.py").read_text(encoding="utf-8").splitlines()
     assert "TP.KTF17" in a3[9]
-    assert "r_son" in a3[76]
+    assert "r_son" in a3[77]
     assert "KUR = 49.1274" in (KOK / "adim45_maliyet.py").read_text(encoding="utf-8").splitlines()[19]
     birim = (KOK / "adim45_birim.py").read_text(encoding="utf-8").splitlines()
     assert "USD stok durur" in birim[8]

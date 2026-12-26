@@ -10,7 +10,7 @@ Senaryo takvimi; ölçüm değil. Katman sonuçları birbirine taşınmaz.
 | ---: | --- | --- | --- | --- | --- |
 | 1 | `K1_mahsup` | 2027-Q1 | 2027-Q4 | mahsup_sektor_evds.py; odeme_mahsup.py | sektor_brut_silinen_oran = 0.421 oran |
 | 2 | `K2_stok` | 2028-Q1 | 2028-Q4 | stok_silim.py; adim1_stok | yeni_tavan_ust_sinir = 0.2582 oran |
-| 3 | `K3_mevduat` | 2029-Q1 | 2029-Q4 | adim4 (adres adayları) | adres_mevduat_toplam = 19361.9 milyar TL |
+| 3 | `K3_mevduat` | 2029-Q1 | 2029-Q4 | adim4 (adres adayları) | adres_mevduat_toplam = 20266.1 milyar TL |
 
 Pencere içi: uygulama oranı çeyrekte `1/n … n/n` (doğrusal kademe). Pencere sonrası: **1,0** (açık kalır).
 
@@ -44,10 +44,10 @@ Pencere içi: uygulama oranı çeyrekte `1/n … n/n` (doğrusal kademe). Pencer
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2026-Q4 | 0.0 | 0.0 | 0.0 | 25349.9 | 25349.9 | 0.0 |
 | 2027-Q4 | 2026.1 | 0.0 | 0.0 | 30162.7 | 28896.2 | 1266.5 |
-| 2029-Q4 | 2026.1 | 14622.6 | 1549.0 | 39788.3 | 33501.0 | 6287.3 |
-| 2031-Q4 | 2026.1 | 14622.6 | 1549.0 | 49413.9 | 35976.2 | 13437.7 |
+| 2029-Q4 | 2026.1 | 14622.6 | 1621.3 | 39788.3 | 33455.8 | 6332.5 |
+| 2031-Q4 | 2026.1 | 14622.6 | 1621.3 | 49413.9 | 35786.2 | 13627.7 |
 
-Tam kademe (2031-Q4): yıllık itiş freni ≈ **2026.1 milyar TL** (≈ %42.1 itiş); K2 brüt üst sınır **14622.6 milyar**; K3 kredi itişi freni **1549.0 milyar/yıl** (varsayım). F.4 kumul fark **13437.7 milyar** — yalnız itiş proxy; kur/değerleme yok.
+Tam kademe (2031-Q4): yıllık itiş freni ≈ **2026.1 milyar TL** (≈ %42.1 itiş); K2 brüt üst sınır **14622.6 milyar**; K3 kredi itişi freni **1621.3 milyar/yıl** (varsayım). F.4 kumul fark **13627.7 milyar** — yalnız itiş proxy; kur/değerleme yok.
 
 Hane borcu (`uc_kural_senaryo`) bu takvime **bağlı değil**. Çift kayıtta borçlu defteri nominal kalır.
 

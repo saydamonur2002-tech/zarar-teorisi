@@ -16,7 +16,7 @@
   "gsyh_2029": 141198.5,
   "gsyh_2031": 178999.3,
   "FG_2024": 3143.4,
-  "fg_ust_yayin": 9.93,
+  "fg_ust_yayin": 9.95,
   "beta": 0.0439,
   "banka_sb_2024": 11469.0
  },
@@ -3326,7 +3326,7 @@
    "temerrut_0": 3
   }
  },
- "esik_faiz_fg_ust_yuzde": 0,
+ "esik_faiz_fg_ust_yuzde": 1,
  "seyrek": [
   {
    "yogunluk": 0.25,
@@ -3419,7 +3419,7 @@
   },
   "adim3": {
    "kosul_bozulur_stres": true,
-   "faiz_fg_ust_yuzde": 0,
+   "faiz_fg_ust_yuzde": 1,
    "stres_k1_oran_FG": 10.38,
    "stres_k025_oran_FG": 2.59,
    "delta0_tavan_oran_FG": 9.95,

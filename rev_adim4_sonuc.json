@@ -1,17 +1,17 @@
 {
  "faz": "rev F",
  "cift_sayim": {
-  "H_VF2_ZP8": 8322.4,
+  "H_VF2_ZP8": 9082.9,
   "hane_TL_tum_mevduat_2026_03": 8037.1,
-  "YP_gercek_kisi": 6639.4,
-  "ortusme_alt": 285.3,
-  "ortusme_ust": 6639.4,
-  "adres_toplam_eski": 19361.9,
+  "YP_gercek_kisi": 6430.1,
+  "ortusme_alt": 1045.8,
+  "ortusme_ust": 6430.1,
+  "adres_toplam_eski": 20266.1,
   "adres_toplam_yeni_bandi": [
-   12722.5,
-   19076.6
+   13836.0,
+   19220.3
   ],
-  "onerilen": 12722.5,
+  "onerilen": 13836.0,
   "etiket": "kanıt (alt sınır: ZP8 > tüm hane TL mevduatı → ZP8 YP içerir); üst sınır mantıksal"
  },
  "dibs_elinde_tutan": {

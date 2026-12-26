@@ -73,6 +73,33 @@
       "korelasyon": 0.807
     }
   },
+  "A1_stok_oran_2026Q2_D_cevrilmis": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "A1_akim_oran_2026Q2_D_cevrilmis": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "nfp_2026Q2_trilyonTL": {
+    "H": 23.175,
+    "F": -33.136,
+    "B": -1.041,
+    "K": -7.04,
+    "D": 18.042
+  },
   "nfp_2026Q1_trilyonTL": {
     "H": 21.395,
     "F": -30.108,
@@ -186,24 +213,24 @@
         "NFP": 20.2
       }
     },
-    "faiz_ihtiyac_%": 63.21,
+    "faiz_ihtiyac_%": 60.93,
     "tasima_kapasitesi_trilyonTL": {
-      "Ha_asgari": 0.92,
-      "Hm_memur": 1.17,
+      "Ha_asgari": 0.95,
+      "Hm_memur": 1.19,
       "dayanak": "taksit/gelir<=%30, 36 ay"
     },
     "kapasite_kisi_basi_bin_TL": {
-      "Ha": 135,
-      "Hm": 318
+      "Ha": 138,
+      "Hm": 325
     },
     "gozlenen_hane_stresi_trilyonTL": {
-      "takipteki_tuketici_2026-09": 0.372,
-      "ust(takipteki+yakin_izleme_hane_payi)": 2.47
+      "takipteki_tuketici_2026-10": 0.405,
+      "ust(takipteki+yakin_izleme_hane_payi)": 2.5
     },
     "ima_edilen_Ha_borc_payi_ust_siniri": {
       "stres_alt(sadece takipteki)": 0.17,
-      "stres_orta": 0.27,
-      "stres_ust(takipteki+hane payı yakın izleme)": 0.44
+      "stres_orta": 0.28,
+      "stres_ust(takipteki+hane payı yakın izleme)": 0.45
     },
     "D_A_BASE": 0.4,
     "duyarlilik_semasi": {
@@ -218,12 +245,12 @@
         "Ha_borcu_tr": 1.39,
         "kisi_basi_borc_bin_TL": 203,
         "borc/yillik_gelir": 0.6,
-        "yillik_faiz/yillik_gelir": 0.38,
-        "Ha_kapasitesi_tr": 0.92,
-        "odenemez_borc_tr": 0.47,
-        "tanınırsa_ek_karsilik_tr": 0.32,
+        "yillik_faiz/yillik_gelir": 0.37,
+        "Ha_kapasitesi_tr": 0.95,
+        "odenemez_borc_tr": 0.44,
+        "tanınırsa_ek_karsilik_tr": 0.3,
         "ek_karsilik/ozkaynak": 0.07,
-        "u_yasal_sermaye": 0.26,
+        "u_yasal_sermaye": 0.24,
         "lambda_B": 0.0
       },
       {
@@ -232,12 +259,12 @@
         "Ha_borcu_tr": 2.32,
         "kisi_basi_borc_bin_TL": 338,
         "borc/yillik_gelir": 1.0,
-        "yillik_faiz/yillik_gelir": 0.63,
-        "Ha_kapasitesi_tr": 0.92,
-        "odenemez_borc_tr": 1.39,
-        "tanınırsa_ek_karsilik_tr": 0.95,
+        "yillik_faiz/yillik_gelir": 0.61,
+        "Ha_kapasitesi_tr": 0.95,
+        "odenemez_borc_tr": 1.37,
+        "tanınırsa_ek_karsilik_tr": 0.93,
         "ek_karsilik/ozkaynak": 0.21,
-        "u_yasal_sermaye": 0.77,
+        "u_yasal_sermaye": 0.75,
         "lambda_B": 0.0
       },
       {
@@ -246,13 +273,13 @@
         "Ha_borcu_tr": 3.09,
         "kisi_basi_borc_bin_TL": 451,
         "borc/yillik_gelir": 1.34,
-        "yillik_faiz/yillik_gelir": 0.85,
-        "Ha_kapasitesi_tr": 0.92,
-        "odenemez_borc_tr": 2.16,
-        "tanınırsa_ek_karsilik_tr": 1.47,
+        "yillik_faiz/yillik_gelir": 0.82,
+        "Ha_kapasitesi_tr": 0.95,
+        "odenemez_borc_tr": 2.14,
+        "tanınırsa_ek_karsilik_tr": 1.46,
         "ek_karsilik/ozkaynak": 0.32,
-        "u_yasal_sermaye": 1.19,
-        "lambda_B": 0.16
+        "u_yasal_sermaye": 1.18,
+        "lambda_B": 0.15
       },
       {
         "satir_tipi": "duyarlilik",
@@ -260,13 +287,13 @@
         "Ha_borcu_tr": 3.63,
         "kisi_basi_borc_bin_TL": 530,
         "borc/yillik_gelir": 1.57,
-        "yillik_faiz/yillik_gelir": 0.99,
-        "Ha_kapasitesi_tr": 0.92,
-        "odenemez_borc_tr": 2.71,
-        "tanınırsa_ek_karsilik_tr": 1.84,
-        "ek_karsilik/ozkaynak": 0.41,
-        "u_yasal_sermaye": 1.49,
-        "lambda_B": 0.33
+        "yillik_faiz/yillik_gelir": 0.96,
+        "Ha_kapasitesi_tr": 0.95,
+        "odenemez_borc_tr": 2.68,
+        "tanınırsa_ek_karsilik_tr": 1.82,
+        "ek_karsilik/ozkaynak": 0.4,
+        "u_yasal_sermaye": 1.47,
+        "lambda_B": 0.32
       },
       {
         "satir_tipi": "duyarlilik",
@@ -274,12 +301,12 @@
         "Ha_borcu_tr": 5.4,
         "kisi_basi_borc_bin_TL": 789,
         "borc/yillik_gelir": 2.34,
-        "yillik_faiz/yillik_gelir": 1.48,
-        "Ha_kapasitesi_tr": 0.92,
-        "odenemez_borc_tr": 4.48,
-        "tanınırsa_ek_karsilik_tr": 3.04,
+        "yillik_faiz/yillik_gelir": 1.43,
+        "Ha_kapasitesi_tr": 0.95,
+        "odenemez_borc_tr": 4.46,
+        "tanınırsa_ek_karsilik_tr": 3.03,
         "ek_karsilik/ozkaynak": 0.67,
-        "u_yasal_sermaye": 2.46,
+        "u_yasal_sermaye": 2.45,
         "lambda_B": 0.59
       },
       {
@@ -288,12 +315,12 @@
         "Ha_borcu_tr": 6.95,
         "kisi_basi_borc_bin_TL": 1014,
         "borc/yillik_gelir": 3.01,
-        "yillik_faiz/yillik_gelir": 1.9,
-        "Ha_kapasitesi_tr": 0.92,
-        "odenemez_borc_tr": 6.02,
-        "tanınırsa_ek_karsilik_tr": 4.09,
+        "yillik_faiz/yillik_gelir": 1.83,
+        "Ha_kapasitesi_tr": 0.95,
+        "odenemez_borc_tr": 6.0,
+        "tanınırsa_ek_karsilik_tr": 4.08,
         "ek_karsilik/ozkaynak": 0.9,
-        "u_yasal_sermaye": 3.31,
+        "u_yasal_sermaye": 3.3,
         "lambda_B": 0.7
       }
     ],
@@ -394,7 +421,7 @@
     "gozlenen_hane_brut_giris_ceyrek_mrTL": 62.3,
     "satis_payi": 0.22,
     "varsayim": {
-      "gecikme_faizi_yillik_%": 63.2,
+      "gecikme_faizi_yillik_%": 60.9,
       "omur_boyu_tahsilat_%anapara": 16.5,
       "tahsilat_ceyrek_sayisi": 20,
       "uyari": "Gecikme faizi (yasal sınırlar) ve tahsilat hızı doğrulanmadı; birikmiş faiz bu iki varsayıma bağlı."
@@ -423,10 +450,10 @@
         "anapara_toplam_mrTL": 536.5,
         "bankada": 418.0,
         "VYS": 118.4,
-        "birikmis_gecikme_faizi": 89.3,
-        "borclu_yuku(nominal)": 625.8,
+        "birikmis_gecikme_faizi": 85.9,
+        "borclu_yuku(nominal)": 622.4,
         "alacakli_tasidigi_deger": 93.0,
-        "borclu_yuku_fazlasi": 532.8,
+        "borclu_yuku_fazlasi": 529.4,
         "fazla/borclu_yuku_%": 85.1,
         "kumulatif_banka_karsilik_mrTL": 39.9,
         "karsilik/serbest_sermaye_%": 3.2
@@ -436,11 +463,11 @@
         "anapara_toplam_mrTL": 594.4,
         "bankada": 463.2,
         "VYS": 131.2,
-        "birikmis_gecikme_faizi": 203.2,
-        "borclu_yuku(nominal)": 797.6,
+        "birikmis_gecikme_faizi": 194.9,
+        "borclu_yuku(nominal)": 789.3,
         "alacakli_tasidigi_deger": 103.1,
-        "borclu_yuku_fazlasi": 694.5,
-        "fazla/borclu_yuku_%": 87.1,
+        "borclu_yuku_fazlasi": 686.2,
+        "fazla/borclu_yuku_%": 86.9,
         "kumulatif_banka_karsilik_mrTL": 79.8,
         "karsilik/serbest_sermaye_%": 6.5
       },
@@ -449,11 +476,11 @@
         "anapara_toplam_mrTL": 651.8,
         "bankada": 508.0,
         "VYS": 143.8,
-        "birikmis_gecikme_faizi": 345.5,
-        "borclu_yuku(nominal)": 997.4,
+        "birikmis_gecikme_faizi": 330.5,
+        "borclu_yuku(nominal)": 982.4,
         "alacakli_tasidigi_deger": 113.0,
-        "borclu_yuku_fazlasi": 884.4,
-        "fazla/borclu_yuku_%": 88.7,
+        "borclu_yuku_fazlasi": 869.4,
+        "fazla/borclu_yuku_%": 88.5,
         "kumulatif_banka_karsilik_mrTL": 119.6,
         "karsilik/serbest_sermaye_%": 9.7
       },
@@ -462,11 +489,11 @@
         "anapara_toplam_mrTL": 708.8,
         "bankada": 552.5,
         "VYS": 156.3,
-        "birikmis_gecikme_faizi": 521.1,
-        "borclu_yuku(nominal)": 1229.9,
+        "birikmis_gecikme_faizi": 497.0,
+        "borclu_yuku(nominal)": 1205.8,
         "alacakli_tasidigi_deger": 122.9,
-        "borclu_yuku_fazlasi": 1107.0,
-        "fazla/borclu_yuku_%": 90.0,
+        "borclu_yuku_fazlasi": 1082.9,
+        "fazla/borclu_yuku_%": 89.8,
         "kumulatif_banka_karsilik_mrTL": 159.5,
         "karsilik/serbest_sermaye_%": 12.9
       },
@@ -475,11 +502,11 @@
         "anapara_toplam_mrTL": 765.3,
         "bankada": 596.5,
         "VYS": 168.8,
-        "birikmis_gecikme_faizi": 735.3,
-        "borclu_yuku(nominal)": 1500.6,
+        "birikmis_gecikme_faizi": 699.2,
+        "borclu_yuku(nominal)": 1464.5,
         "alacakli_tasidigi_deger": 132.7,
-        "borclu_yuku_fazlasi": 1367.9,
-        "fazla/borclu_yuku_%": 91.2,
+        "borclu_yuku_fazlasi": 1331.8,
+        "fazla/borclu_yuku_%": 90.9,
         "kumulatif_banka_karsilik_mrTL": 199.4,
         "karsilik/serbest_sermaye_%": 16.1
       },
@@ -488,11 +515,11 @@
         "anapara_toplam_mrTL": 821.4,
         "bankada": 640.2,
         "VYS": 181.1,
-        "birikmis_gecikme_faizi": 994.4,
-        "borclu_yuku(nominal)": 1815.8,
+        "birikmis_gecikme_faizi": 942.8,
+        "borclu_yuku(nominal)": 1764.1,
         "alacakli_tasidigi_deger": 142.4,
-        "borclu_yuku_fazlasi": 1673.4,
-        "fazla/borclu_yuku_%": 92.2,
+        "borclu_yuku_fazlasi": 1621.7,
+        "fazla/borclu_yuku_%": 91.9,
         "kumulatif_banka_karsilik_mrTL": 239.3,
         "karsilik/serbest_sermaye_%": 19.4
       },
@@ -501,11 +528,11 @@
         "anapara_toplam_mrTL": 876.9,
         "bankada": 683.6,
         "VYS": 193.3,
-        "birikmis_gecikme_faizi": 1306.0,
-        "borclu_yuku(nominal)": 2183.0,
+        "birikmis_gecikme_faizi": 1234.3,
+        "borclu_yuku(nominal)": 2111.2,
         "alacakli_tasidigi_deger": 152.0,
-        "borclu_yuku_fazlasi": 2030.9,
-        "fazla/borclu_yuku_%": 93.0,
+        "borclu_yuku_fazlasi": 1959.1,
+        "fazla/borclu_yuku_%": 92.8,
         "kumulatif_banka_karsilik_mrTL": 279.1,
         "karsilik/serbest_sermaye_%": 22.6
       },
@@ -514,11 +541,11 @@
         "anapara_toplam_mrTL": 932.0,
         "bankada": 726.6,
         "VYS": 205.4,
-        "birikmis_gecikme_faizi": 1678.7,
-        "borclu_yuku(nominal)": 2610.7,
+        "birikmis_gecikme_faizi": 1581.3,
+        "borclu_yuku(nominal)": 2513.3,
         "alacakli_tasidigi_deger": 161.6,
-        "borclu_yuku_fazlasi": 2449.1,
-        "fazla/borclu_yuku_%": 93.8,
+        "borclu_yuku_fazlasi": 2351.7,
+        "fazla/borclu_yuku_%": 93.6,
         "kumulatif_banka_karsilik_mrTL": 319.0,
         "karsilik/serbest_sermaye_%": 25.8
       }
@@ -581,7 +608,7 @@
     "parametreler": {
       "e0_alacakli_kayip_orani": 0.8266,
       "beklenen_tahsilat": 0.165,
-      "gecikme_faizi_yillik_%": 63.2,
+      "gecikme_faizi_yillik_%": 60.9,
       "serbest_sermaye_trilyonTL": 1.236,
       "satis_payi": 0.22
     },
@@ -623,42 +650,42 @@
     "senaryolar": {
       "A_hane_Ha_odenemez_borc_taninir": {
         "borclu": "H",
-        "anapara_trilyonTL": 2.16,
+        "anapara_trilyonTL": 2.14,
         "ESKI_transfer_lam0.5": {
-          "H": -2.141,
-          "F": -0.001,
-          "B": -0.008,
-          "K": -0.002,
-          "D": -0.008
+          "H": -2.14,
+          "F": -0.0,
+          "B": -0.0,
+          "K": -0.0,
+          "D": -0.0
         },
         "YENI_cift_kayit": {
           "t=0": {
-            "H": -0.205,
-            "F": -0.153,
+            "H": -0.198,
+            "F": -0.149,
             "B": -1.236,
-            "K": -0.11,
-            "D": -0.082,
-            "toplam": -1.785
+            "K": -0.107,
+            "D": -0.079,
+            "toplam": -1.769
           },
           "t=4": {
-            "H": -2.009,
-            "F": -0.153,
+            "H": -1.902,
+            "F": -0.149,
             "B": -1.236,
-            "K": -0.11,
-            "D": -0.082,
-            "toplam": -3.59
+            "K": -0.107,
+            "D": -0.079,
+            "toplam": -3.473
           },
           "t=8": {
-            "H": -5.29,
-            "F": -0.153,
+            "H": -4.932,
+            "F": -0.149,
             "B": -1.236,
-            "K": -0.11,
-            "D": -0.082,
-            "toplam": -6.87
+            "K": -0.107,
+            "D": -0.079,
+            "toplam": -6.503
           }
         },
-        "t0_alacakli_kaybi_toplam": 1.785,
-        "banka_sermaye_asimi": 0.467
+        "t0_alacakli_kaybi_toplam": 1.769,
+        "banka_sermaye_asimi": 0.451
       },
       "B_hane_gozlenen_4_ceyrek_giris": {
         "borclu": "H",
@@ -680,20 +707,20 @@
             "toplam": -0.206
           },
           "t=4": {
-            "H": -0.208,
+            "H": -0.198,
             "F": -0.005,
             "B": -0.196,
             "K": -0.004,
             "D": -0.0,
-            "toplam": -0.414
+            "toplam": -0.404
           },
           "t=8": {
-            "H": -0.587,
+            "H": -0.551,
             "F": -0.005,
             "B": -0.196,
             "K": -0.004,
             "D": -0.0,
-            "toplam": -0.793
+            "toplam": -0.757
           }
         },
         "t0_alacakli_kaybi_toplam": 0.206,
@@ -720,19 +747,19 @@
           },
           "t=4": {
             "H": -0.139,
-            "F": -0.835,
+            "F": -0.796,
             "B": -0.354,
             "K": -0.092,
             "D": -0.242,
-            "toplam": -1.662
+            "toplam": -1.623
           },
           "t=8": {
             "H": -0.139,
-            "F": -2.354,
+            "F": -2.212,
             "B": -0.354,
             "K": -0.092,
             "D": -0.242,
-            "toplam": -3.181
+            "toplam": -3.039
           }
         },
         "t0_alacakli_kaybi_toplam": 0.827,

@@ -37,6 +37,8 @@ pip install -r requirements.txt
 
 `evds_cek.py` ağı kullanır. `*_ham.csv` dosyalarında 7 Ekim 2026 çekimi durur; 9 Kasım 2026 çekimi yeni dönemleri ekler. Yeniden çekmeden de sonraki adımlar çalışır.
 
+2026-Q2 matrisleri (`L_v2_2026-Q2.csv` vb.) stoktan üretilir ve geçicidir; değerleme paneli 2026-Q1’de durur. Neden: [`VERI_GUNCELLEME_2026-12.md`](VERI_GUNCELLEME_2026-12.md).
+
 ## Ana çıktılar
 
 | Dosya | Ne |

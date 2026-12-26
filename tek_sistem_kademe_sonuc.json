@@ -36,7 +36,7 @@
         "uzunluk_ceyrek": 4,
         "katman": "adim4 (adres adayları)",
         "ref_etiket": "adres_mevduat_toplam",
-        "ref_deger": 19361.9,
+        "ref_deger": 20266.1,
         "ref_birim": "milyar TL"
       }
     ],
@@ -60,11 +60,11 @@
           "k1_itis_azalt_yillik": 2026.1
         },
         "2029-Q4": {
-          "f4_fark_milyar": 6287.3,
+          "f4_fark_milyar": 6332.5,
           "k1_itis_azalt_yillik": 2026.1
         },
         "2031-Q4": {
-          "f4_fark_milyar": 13437.7,
+          "f4_fark_milyar": 13627.7,
           "k1_itis_azalt_yillik": 2026.1
         }
       }
